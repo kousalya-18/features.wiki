@@ -39,6 +39,7 @@ A dual-sided platform connecting the **i45G Admin console** with a **candidate-f
 ## App structure at a glance
 
 **User App:** Home/Dashboard, Sessions, Library, Profile, Scan, Notifications, Contact Support
+
 **Admin Console:** Partners, Events (9 tabs), Calendar, Forms, Library, Coupons, System
 
 ## Scope notes
@@ -48,4 +49,11 @@ A dual-sided platform connecting the **i45G Admin console** with a **candidate-f
 
 ---
 
-**Maintained by:** Kousalya (Intern) — for corrections or questions, reach out via [team channel/email — fill in whatever your org uses].
+
+## Contributing to this Wiki
+
+- Keep facts and assumptions clearly separated — label unverified details as **"Unconfirmed — please verify."**
+- Match existing page structure (heading levels, table formats) when adding new pages.
+- Add new pages to `_Sidebar.md` under the correct section so they don't become orphaned.
+- Note the environment/version you tested against, if behavior might differ between dev and production.
+- Keep one page per feature area — don't split a single feature across multiple pages unless it's genuinely large.
