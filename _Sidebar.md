@@ -14,12 +14,12 @@
 - [Forms & Assessments](Forms-and-Assessments)
 - [Payments & Coupons](Payments-and-Coupons)
 - [Messaging & Notifications](Messaging-and-Notifications)
-- [Admission & Partners](Admission-and-Partner-Collaboration)
+- [Admission & Partner Collaboration](Admission-and-Partner-Collaboration)
 - [Arena (Live Quiz)](Arena-Live-Quiz)
 - [Calendar](Calendar)
 - [Profile & Support](Profile-and-Support)
 - [Reporting & Analytics](Reporting-and-Analytics)
-- [System Administration](System-Administration)
+- [System Administration (admin-only)](System-Administration)
 
 **Testing & Roadmap**
 - [End-to-End Testing Flow](End-to-End-Testing-Flow)
