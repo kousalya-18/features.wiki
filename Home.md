@@ -4,6 +4,8 @@
 
 A dual-sided platform connecting the **i45G Admin console** with a **candidate-facing application**. Admins manage Partners (institutions/companies), schedule Events, build Forms and Library content, run Payments, Coupons, Messaging, Admission and the live Arena quiz module. Candidates register via QR/link, attend sessions, complete forms, view library content, make payments, and track their own progress.
 
+> **Note:** The Journey tier-progression system is planned but not yet implemented in this build. See [Roadmap and In-Progress Features](Roadmap-and-In-Progress-Features) for details.
+
 > Documented from a **development/sandbox** environment (Version: dev · Environment: development · SMS mode: Sandbox · Redis: Not Configured). Some behavior may differ in production.
 
 ## Start here
@@ -43,3 +45,7 @@ A dual-sided platform connecting the **i45G Admin console** with a **candidate-f
 
 - The **System → Testing** module was intentionally left unexplored.
 - The in-progress **"Journey" tier-progression system** (feature flags: `arena_live`, `auto_provisioning`, `journey_dashboard`, `open_signup`, `progression_enforce`, `progression_shadow`) is under active development and mostly excluded here — see [Roadmap](Roadmap-and-In-Progress-Features).
+
+---
+
+**Maintained by:** Kousalya (Intern) — for corrections or questions, reach out via [team channel/email — fill in whatever your org uses].
