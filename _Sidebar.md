@@ -23,5 +23,5 @@
 
 **Testing & Roadmap**
 - [End-to-End Testing Flow](End-to-End-Testing-Flow)
-- [Roadmap & In-Progress](Roadmap-and-In-Progress-Features)
-- [Open Items](Open-Items)
+- [Roadmap & In-Progress Features](Roadmap-and-In-Progress-Features)
+- [Open Items Requiring Clarification](Open-Items)
