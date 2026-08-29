@@ -1,25 +1,44 @@
 # Messaging & Notifications
 
-| | |
+| Path Type | Details |
 |---|---|
 | **Admin path** | Event detail → Messages tab → Send a message |
 | **User path** | Notifications (bell icon) → updates panel |
 
-## How it works
+## Admin: Send a Message
 
-- **Send a message:** free-text body, optional join link (e.g. Google Meet), and custom button text.
-- Messages **cannot be edited or deleted** once sent; corrections require a follow-up message.
-- Delivery scope extends to everyone registered for the event and the rest of its series.
-- "Seen" is defined as candidates who opened the notification, with a documented historical exception for messages sent before 10 August 2026.
-- A **Sent log** records message history on the admin side.
-- **User-side Notifications:** bell-icon entry point to an updates panel, with sound control, close action, and an empty state.
+- Free-text body
+- Optional join link (e.g. Google Meet)
+- Custom button text
+- Messages **cannot be edited or deleted** once sent — corrections require a follow-up message
+- Delivery scope extends to everyone registered for the event **and the rest of its series**
+
+> ⚠️ **Unconfirmed — please verify:** "Seen" is defined as candidates who opened the notification, with a documented historical exception for messages sent before 10 August 2026. The exact nature of that exception (why it exists, how it affects reporting) wasn't detailed — confirm with the dev team. See [Open Items](Open-Items).
+
+## Admin: Sent Log
+
+Records message history on the admin side.
+
+## User: Notifications Panel
+
+Bell-icon entry point to an updates panel, with sound control, close action, and an empty state.
 
 ## Cross-reference
 
-> Every message sent from an Event's Messages tab is what populates the candidate's Notifications panel and the Sent log the admin sees.
+Every message sent from an Event's Messages tab is what populates the candidate's Notifications panel and the Sent log the admin sees.
 
-## Testing status (from Master Sheet)
+## Testing Status
 
-**Messages — ✅ Available**
+*(Source: Master Sheet — verify freshness against current build before relying on this section.)*
 
-Test cases: Sent message appears in candidate Notifications · Messages cannot be edited/deleted once sent · Delivery reaches everyone registered for the event + series · Sent log records history on admin side; 'Seen' = opened.
+| Sub-feature | Status |
+|---|---|
+| Messages | ✅ Available |
+
+### Test Cases
+
+- [ ] Sent message appears in candidate Notifications
+- [ ] Messages cannot be edited/deleted once sent
+- [ ] Delivery reaches everyone registered for the event + series
+- [ ] Sent log records history on admin side
+- [ ] "Seen" = opened
