@@ -20,6 +20,7 @@ There are two form types: **Assessment form** and **Feedback form**.
 Carry no scores or marks.
 
 ## Creation & Attachment
+<img width="579" height="397" alt="forms" src="https://github.com/user-attachments/assets/56823a3d-be84-4b59-9ea4-e52d2f8bbe6b" />
 
 Forms are created independently in the central **Forms** module, then manually attached to a specific event from that event's **Forms tab** — **creation and attachment are two separate steps.**
 
