@@ -10,6 +10,7 @@
 Live list of candidates registered via this specific event. Empty state shown when no registrations exist yet.
 
 ## User: Sessions List
+<img width="467" height="437" alt="sessions - user" src="https://github.com/user-attachments/assets/8773b3a4-b8b7-4dd8-821e-f45e47ce79ac" />
 
 - Summary line (e.g. "2 sessions in your journey")
 - Per-session status: **ENDED** (lifecycle) shown separately from a green **completion checkmark** — two distinct status concepts
