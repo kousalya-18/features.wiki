@@ -4,6 +4,7 @@
 |---|---|
 | **Admin path** | Partner detail → Schedule an event → Event detail → Overview tab → Registration QR |
 | **User path** | Scan (QR scanner) → candidate joins the event → event appears under Sessions |
+<img width="633" height="517" alt="event setup" src="https://github.com/user-attachments/assets/08dc74c4-8a9c-41d1-b51a-f8b8ea47c495" />
 
 ## Overview & Stats
 
