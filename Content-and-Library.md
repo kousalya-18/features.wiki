@@ -6,6 +6,7 @@
 | **User path** | Library (browse materials); Session content surfaces within Session detail |
 
 ## Central Library
+<img width="624" height="249" alt="library" src="https://github.com/user-attachments/assets/7b1011c4-0964-4cfd-9a96-c1cc5a99709d" />
 
 Search by title or tag. **+ New resource** with a resource-type selector.
 
@@ -25,6 +26,7 @@ Search by title or tag. **+ New resource** with a resource-type selector.
 > ⚠️ **Unconfirmed — please verify:** Whether the Content tab's **Files/Videos** sections are the same underlying resource type as Library's Video/PDF/Slides selector displayed differently, or a genuinely separate system for event-specific content not sourced from the central Library. See [Open Items](Open-Items).
 
 ## User-Side Library
+<img width="552" height="303" alt="library user" src="https://github.com/user-attachments/assets/3700db4c-ca53-4cdc-9040-8089f66edcf7" />
 
 Browsable list of materials with **All / Recently Viewed / Saved** tabs, search, and an empty state when no materials exist.
 
