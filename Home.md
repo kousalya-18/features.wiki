@@ -1,5 +1,9 @@
 # my.i45g.com — Application Wiki
 
+<p align="left">
+  <img width="675" height="150" alt="i45g logo" src="https://github.com/user-attachments/assets/0bfb4411-001c-480a-a708-3a464dca01aa" />
+</p>
+
 **i45G Coaching & Cohort Management Platform**
 
 A dual-sided platform connecting the **i45G Admin console** with a **candidate-facing application**. Admins manage Partners (institutions/companies), schedule Events, build Forms and Library content, run Payments, Coupons, Messaging, Admission and the live Arena quiz module. Candidates register via QR/link, attend sessions, complete forms, view library content, make payments, and track their own progress.
