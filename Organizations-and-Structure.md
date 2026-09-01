@@ -15,6 +15,7 @@ The umbrella organization. See [Terminology](Terminology) for its backend/Activi
 - **Partner detail page shows:** status badge, events/units summary line, Archive action, + New Event action
 
 ## Unit
+<img width="496" height="169" alt="unit" src="https://github.com/user-attachments/assets/673a0884-339a-45f7-a7c8-254b81404b67" />
 
 A child entity nested under a Partner. It's a structural/organizational entity, **not** a session or event in its own right.
 
