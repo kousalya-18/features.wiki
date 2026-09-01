@@ -6,12 +6,14 @@
 | **User path** | Session detail → Payment information; discount code entry at checkout |
 
 ## Payment Link Generator
+<img width="581" height="329" alt="payment" src="https://github.com/user-attachments/assets/3f28996e-9f98-4b8b-bbdf-ba1f321237d9" />
 
 - Amount (₹)
 - Optional expiry date and time
 - **Create pay link** action
 
 ## Promotions
+<img width="581" height="305" alt="payment promotions" src="https://github.com/user-attachments/assets/8d7d45a6-d698-458b-ac1c-7b4134b60c49" />
 
 - Applicable to every participant registered for the event (not partner-specific)
 - Gated until a payment amount is set
