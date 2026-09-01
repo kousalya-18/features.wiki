@@ -6,6 +6,7 @@
 | **User path** | Notifications (bell icon) → updates panel |
 
 ## Admin: Send a Message
+<img width="575" height="356" alt="messages" src="https://github.com/user-attachments/assets/6624187a-ddc5-4518-9a91-a31f3b53f9b6" />
 
 - Free-text body
 - Optional join link (e.g. Google Meet)
