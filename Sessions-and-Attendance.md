@@ -6,6 +6,7 @@
 | **User path** | Home / Dashboard → Sessions (list) → Session detail |
 
 ## Admin: Roster Tab
+<img width="733" height="526" alt="roster" src="https://github.com/user-attachments/assets/f8416486-93e1-4e26-bda2-92cfa3cff784" />
 
 Live list of candidates registered via this specific event. Empty state shown when no registrations exist yet.
 
