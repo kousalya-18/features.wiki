@@ -6,6 +6,7 @@
 | **User path** | — (no direct user-facing equivalent) |
 
 ## Overview
+<img width="828" height="312" alt="calendar" src="https://github.com/user-attachments/assets/6456c5f8-bbf0-4562-af39-195e406426d1" />
 
 A cross-partner calendar aggregating all events.
 
