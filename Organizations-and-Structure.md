@@ -6,6 +6,7 @@
 | **User path** | Profile — candidate sees their own organization/category info (read-only) |
 
 ## Partner
+<img width="800" height="426" alt="Organizations and Structure 2" src="https://github.com/user-attachments/assets/08a4e76d-77af-4482-aebe-05884f2388a8" />
 
 The umbrella organization. See [Terminology](Terminology) for its backend/Activity Log naming.
 
